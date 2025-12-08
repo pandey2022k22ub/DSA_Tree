@@ -52,8 +52,9 @@ if (level > maxi) {
         ans.push_back(ptr->data);
         maxi = level;
     }
-    RightHeight(ptr->left, level+ 1, maxi,ans);
+    
     RightHeight(ptr->right, level +1, maxi,ans);
+    RightHeight(ptr->left, level+ 1, maxi,ans);
 }
 
 vector<int> print(Node *root) {
